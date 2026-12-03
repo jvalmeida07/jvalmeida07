@@ -1,34 +1,36 @@
-# Olá, eu sou o João Victor Almeida 👋
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:16243A,100:1E3A5F&height=190§ion=header&text=Jo%C3%A3o%20Victor%20Almeida&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%26%20Infraestrutura%20%7C%20Cloud%20%7C%20Observabilidade&descAlignY=60&descSize=16" alt="Banner João Victor Almeida" />
+</div>
 
-Profissional de Tecnologia com foco em **DevOps, Infraestrutura e Monitoramento**, atuando na sustentação, automação e confiabilidade de ambientes críticos. Graduado em Análise e Desenvolvimento de Sistemas e pós-graduando em **DevOps pela FIAP**, uno experiência prática em servidores, redes e virtualização com base em desenvolvimento Back-End.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF¢er=true&vCenter=true&width=680&lines=DevOps+%26+Infraestrutura+%7C+P%C3%B3s-Graduando+em+DevOps+(FIAP);AWS+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+DevSecOps;Zabbix+%E2%80%A2+Grafana+%E2%80%A2+Prometheus+%E2%80%A2+Proxmox+%E2%80%A2+Linux" alt="Typing SVG" />
+</div>
 
-### 🚀 Foco atual
-- Automação de pipelines **CI/CD e DevSecOps** (GitHub Actions, Gitleaks, Semgrep, Trivy)
-- Orquestração de containers com **Docker e Kubernetes (K3s)**
-- Observabilidade, segurança e alta disponibilidade de infraestrutura
+<br>
 
-### 🛠️ Stack Técnica
-- **DevOps & Cloud:** AWS, Docker, Kubernetes, CI/CD (GitHub Actions), Git
-- **Monitoramento & Observabilidade:** Zabbix, Grafana, Prometheus
-- **Infraestrutura, Redes & Segurança:** Linux, Windows Server, Proxmox, LXC, VMware, Active Directory, pfSense, VLANs, VPN, Backup Corporativo
-- **Bancos de Dados:** PostgreSQL, MySQL, SQL Server, Oracle
-- **Desenvolvimento & Automação:** Python (FastAPI, Flask), Java (Spring Boot, Spring Security), SQL (T-SQL, PL/SQL)
+<div align="center">
+  <a href="https://www.linkedin.com/in/joaovictor-almeida07/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:joaovictor.almeida7@outlook.com" target="_blank">
+    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook" />
+  </a>
+  <img src="https://img.shields.io/badge/Santos%2C%20SP-161B22?style=for-the-badge&logo=googlemaps&logoColor=58A6FF" alt="Santos, SP" />
+  <img src="https://komarev.com/ghpvc/?username=jvalmeida07&label=VISITAS&color=1f6feb&style=for-the-badge" alt="Contador de visitas" />
+</div>
 
-### 📫 Contato
-- **LinkedIn:** [linkedin.com/in/joaovictor-almeida07](https://www.linkedin.com/in/joaovictor-almeida07/)
-- **E-mail:** joaovictor.almeida7@outlook.com
+<br>
 
-<!--
-**jvalmeida07/jvalmeida07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `whoami`
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+profissional: João Victor Almeida
+foco: DevOps, Infraestrutura & Observabilidade
+formacao:
+  - Pós-Graduação em DevOps — FIAP (em curso)
+  - Análise e Desenvolvimento de Sistemas — Unisanta
+atuacao:
+  - Sustentação, segurança e alta disponibilidade de ambientes críticos
+  - Automação de pipelines CI/CD & DevSecOps (Shift-Left)
+  - Administração de servidores Linux/Windows, virtualização e redes corporativas
+  - Base em Back-End (Java/Spring Boot & Python) conectando código e operação
