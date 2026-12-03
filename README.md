@@ -1,139 +1,90 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:16243A,100:1E3A5F&height=190§ion=header&text=Jo%C3%A3o%20Victor%20Almeida&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%26%20Infraestrutura%20%7C%20Cloud%20%7C%20Observabilidade&descAlignY=60&descSize=16" alt="Banner João Victor Almeida" />
-</div><h1 align="left">Olá 👋! Eu sou o João Victor Almeida</h1>
+&lt;h1 align=&quot;left&quot;&gt;Olá 👋! Eu sou o João Victor Almeida&lt;/h1&gt;
 
-<p align="left">
-Profissional de Tecnologia com foco em <strong>DevOps, Infraestrutura e Monitoramento</strong>, atuando na sustentação, automação e confiabilidade de ambientes críticos. Graduado em Análise e Desenvolvimento de Sistemas e pós-graduando em <strong>DevOps pela FIAP</strong>, uno experiência prática em servidores, redes e virtualização com base em desenvolvimento Back-End.
-</p>
+&lt;p align=&quot;left&quot;&gt;
+Profissional de Tecnologia com foco em &lt;strong&gt;DevOps, Infraestrutura e Monitoramento&lt;/strong&gt;, atuando na sustentação, automação e confiabilidade de ambientes críticos. Graduado em Análise e Desenvolvimento de Sistemas e pós-graduando em &lt;strong&gt;DevOps pela FIAP&lt;/strong&gt;, uno experiência prática em servidores, redes e virtualização com base em desenvolvimento Back-End.
+&lt;/p&gt;
 
-<h2 align="left">Sobre mim</h2>
+&lt;h2 align=&quot;left&quot;&gt;Sobre mim&lt;/h2&gt;
 
-<p align="left">
-💻 Atuo com sustentação de infraestrutura, administração de servidores Linux/Windows Server, redes corporativas e observabilidade.<br>
-📚 Pós-graduando em <strong>DevOps na FIAP</strong>.<br>
-🔐 Focado em automação de pipelines <strong>CI/CD e DevSecOps</strong>, containerização com <strong>Docker & Kubernetes (K3s)</strong> e segurança operacional.<br>
+&lt;p align=&quot;left&quot;&gt;
+💻 Atuo com sustentação de infraestrutura, administração de servidores Linux/Windows Server, redes corporativas e observabilidade.&lt;br&gt;
+📚 Pós-graduando em &lt;strong&gt;DevOps na FIAP&lt;/strong&gt;.&lt;br&gt;
+🔐 Focado em automação de pipelines &lt;strong&gt;CI/CD e DevSecOps&lt;/strong&gt;, containerização com &lt;strong&gt;Docker &amp; Kubernetes (K3s)&lt;/strong&gt; e segurança operacional.&lt;br&gt;
 🌱 Experiência prévia em desenvolvimento Back-End (Java/Spring Boot e Python) e arquitetura técnica na Stud.IA.
-</p>
+&lt;/p&gt;
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/joaovictor-almeida07/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
-  <a href="mailto:joaovictor.almeida7@outlook.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoftoutlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Outlook" />
-  </a>
-</div>
-
----
-
-### ⭐ GitHub Stats
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=jvalmeida07&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=pt-br&hide_border=false" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jvalmeida07&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Linguagens mais usadas" />
-</div>
+&lt;div align=&quot;left&quot;&gt;
+  &lt;a href=&quot;https://www.linkedin.com/in/joaovictor-almeida07/&quot; target=&quot;_blank&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&quot; height=&quot;35&quot; alt=&quot;LinkedIn&quot; /&gt;
+  &lt;/a&gt;
+  &amp;nbsp;
+  &lt;a href=&quot;mailto:joaovictor.almeida7@outlook.com&quot; target=&quot;_blank&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&amp;logo=minutemailer&amp;logoColor=white&quot; height=&quot;35&quot; alt=&quot;Outlook&quot; /&gt;
+  &lt;/a&gt;
+&lt;/div&gt;
 
 ---
 
-<h2 align="left">☁️ DevOps, Cloud & Observabilidade</h2>
+&lt;h2 align=&quot;left&quot;&gt;📈 Atividade no GitHub&lt;/h2&gt;
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="42" alt="AWS" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="42" alt="Docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" height="42" alt="Kubernetes" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="42" alt="GitHub Actions" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="42" alt="Linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" height="42" alt="Grafana" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" height="42" alt="Prometheus" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git" />
-</div>
-
-<br>
-
-### 🖥️ Infraestrutura, Virtualização & Redes
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" height="30" alt="Zabbix" />
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" height="30" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" height="30" alt="VMware" />
-  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" height="30" alt="pfSense" />
-  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="30" alt="Windows Server" />
-  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" height="30" alt="Active Directory" />
-  <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=for-the-badge&logo=truenas&logoColor=white" height="30" alt="TrueNAS" />
-</div>
-
-<br>
-
-### 💻 Linguagens & Frameworks
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" alt="Spring Boot" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" height="40" alt="Flask" />
-</div>
-
-<br>
-
-### 🛢️ Bancos de Dados
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="34" alt="PostgreSQL" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="34" alt="MySQL" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="34" alt="SQL Server" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="34" alt="Oracle" />
-</div>
+&lt;div align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=jvalmeida07&amp;theme=dracula&amp;area=true&amp;hide_border=false&quot; width=&quot;100%&quot; alt=&quot;Gráfico de contribuições no GitHub&quot; /&gt;
+&lt;/div&gt;
 
 ---
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=jvalmeida07.jvalmeida07&" alt="Visitantes" />
-</div>
+&lt;h2 align=&quot;left&quot;&gt;☁️ DevOps, Cloud &amp; Observabilidade&lt;/h2&gt;
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF¢er=true&vCenter=true&width=680&lines=DevOps+%26+Infraestrutura+%7C+P%C3%B3s-Graduando+em+DevOps+(FIAP);AWS+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD+%E2%80%A2+DevSecOps;Zabbix+%E2%80%A2+Grafana+%E2%80%A2+Prometheus+%E2%80%A2+Proxmox+%E2%80%A2+Linux" alt="Typing SVG" />
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/joaovictor-almeida07/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:joaovictor.almeida7@outlook.com" target="_blank">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook" />
-  </a>
-  <img src="https://img.shields.io/badge/Santos%2C%20SP-161B22?style=for-the-badge&logo=googlemaps&logoColor=58A6FF" alt="Santos, SP" />
-  <img src="https://komarev.com/ghpvc/?username=jvalmeida07&label=VISITAS&color=1f6feb&style=for-the-badge" alt="Contador de visitas" />
-</div>
+&lt;div align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg&quot; height=&quot;42&quot; alt=&quot;AWS&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg&quot; height=&quot;42&quot; alt=&quot;Docker&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg&quot; height=&quot;42&quot; alt=&quot;Kubernetes&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg&quot; height=&quot;42&quot; alt=&quot;GitHub Actions&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg&quot; height=&quot;42&quot; alt=&quot;Linux&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg&quot; height=&quot;42&quot; alt=&quot;Grafana&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg&quot; height=&quot;42&quot; alt=&quot;Prometheus&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg&quot; height=&quot;42&quot; alt=&quot;Git&quot; /&gt;
+&lt;/div&gt;
 
 <br>
 
-### `whoami`
+&lt;h3 align=&quot;left&quot;&gt;🖥️ Infraestrutura, Virtualização &amp; Redes&lt;/h3&gt;
 
-```yaml
-profissional: João Victor Almeida
-foco: DevOps, Infraestrutura & Observabilidade
-formacao:
-  - Pós-Graduação em DevOps — FIAP (em curso)
-  - Análise e Desenvolvimento de Sistemas — Unisanta
-atuacao:
-  - Sustentação, segurança e alta disponibilidade de ambientes críticos
-  - Automação de pipelines CI/CD & DevSecOps (Shift-Left)
-  - Administração de servidores Linux/Windows, virtualização e redes corporativas
-  - Base em Back-End (Java/Spring Boot & Python) conectando código e operação
+&lt;div align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&amp;logo=zabbix&amp;logoColor=white&quot; height=&quot;30&quot; alt=&quot;Zabbix&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white&quot; height=&quot;30&quot; alt=&quot;Proxmox&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/VMware-607078?style=for-the-badge&amp;logo=vmware&amp;logoColor=white&quot; height=&quot;30&quot; alt=&quot;VMware&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/pfSense-212121?style=for-the-badge&amp;logo=pfsense&amp;logoColor=white&quot; height=&quot;30&quot; alt=&quot;pfSense&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&quot; height=&quot;30&quot; alt=&quot;Windows Server&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Active_Directory-005A9E?style=for-the-badge&quot; height=&quot;30&quot; alt=&quot;Active Directory&quot; /&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/TrueNAS-0095D5?style=for-the-badge&amp;logo=truenas&amp;logoColor=white&quot; height=&quot;30&quot; alt=&quot;TrueNAS&quot; /&gt;
+&lt;/div&gt;
+
+<br>
+
+&lt;h3 align=&quot;left&quot;&gt;💻 Linguagens &amp; Frameworks&lt;/h3&gt;
+
+&lt;div align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg&quot; height=&quot;40&quot; alt=&quot;Python&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg&quot; height=&quot;40&quot; alt=&quot;Java&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg&quot; height=&quot;40&quot; alt=&quot;Spring Boot&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg&quot; height=&quot;40&quot; alt=&quot;FastAPI&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://img.shields.io/badge/Flask-000000?style=for-the-badge&amp;logo=flask&amp;logoColor=white&quot; height=&quot;34&quot; alt=&quot;Flask&quot; /&gt;
+&lt;/div&gt;
+
+<br>
+
+&lt;h3 align=&quot;left&quot;&gt;🛢️ Bancos de Dados&lt;/h3&gt;
+
+&lt;div align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg&quot; height=&quot;36&quot; alt=&quot;PostgreSQL&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg&quot; height=&quot;36&quot; alt=&quot;MySQL&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg&quot; height=&quot;36&quot; alt=&quot;SQL Server&quot; /&gt;&amp;nbsp;&amp;nbsp;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg&quot; height=&quot;36&quot; alt=&quot;Oracle&quot; /&gt;
+&lt;/div&gt;
+
+---
+
+&lt;div align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://visitor-badge.laobi.icu/badge?page_id=jvalmeida07.jvalmeida07&quot; alt=&quot;Visitantes&quot; /&gt;
+&lt;/div&gt;
